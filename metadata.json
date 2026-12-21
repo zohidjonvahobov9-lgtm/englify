@@ -1,0 +1,6 @@
+{
+  "name": "Englify",
+  "description": "Learn English smarter, speak confidently, and track your real progress with Englify.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
